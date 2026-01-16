@@ -1,0 +1,260 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.nva{
+    background-color: #1A1A1A;
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    position: fixed;
+     z-index: 10;  
+}
+.nva a{
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: 30px;
+   
+    text-decoration: none;
+    
+}
+.nva a:hover{
+    color: #D15B2F;
+}
+.header{
+    width: 100%;
+    height: 600px;
+    background-color: #2C2C2C;
+    text-align: center;
+}
+.header h1{
+    padding-top: 200px;
+    text-align: center;
+    color: white;
+    font-size: 55px
+}
+.header p{
+    padding-top: 30px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+.header .box{
+    margin-top: 30px;
+    padding-top: 18px;
+    width: 180px;
+    height: 60px;
+    text-align: center;
+    display: inline-block;
+    background-color: #FF6B35;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    margin-right: 20px;
+}
+.header a{
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    
+    text-decoration: none;
+}
+.header .box:hover{
+    box-shadow: 0 5px 10px rgb(203, 111, 32);
+    transform: translateY(-3px);
+
+}
+.header .box2{
+    margin-top: 30px;
+    padding-top: 18px;
+    width: 180px;
+    height: 60px;
+    text-align: center;
+    display: inline-block;
+    background-color: #ffffff00;
+    border-radius: 10px;
+    border: 2px solid white;
+    transition: all 0.3s ease;
+}
+.header .box2:hover{
+    box-shadow: 0 5px 10px rgba(0, 0, 0,0.2);
+    transform: translateY(-3px);
+}
+.main{
+    width: 100%;
+    height: 2700px;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+.main h2{
+    color: #FF6B35;
+    padding-top: 60px;
+    text-align: left;
+    padding-left: 150px;
+    font-size: 30px;
+}
+.main hr{
+    
+    border-radius: 1px;
+    border: 1px solid #FF6B35;
+    width: 80%;
+    margin: 40px auto;
+}
+.main .text1{
+    color: #FF6B35;
+    text-align: left;
+    padding-left: 150px;
+    font-weight: bold;
+
+
+}
+.main .text2{
+    color: #2C2C5B;
+    text-align: left;
+    padding-left: 9px;
+}
+.main .background{
+    margin-top: 100px;
+    background-color: #F8F9FA;
+    text-align: center;
+    width: 100%;
+    height: 1000px;
+}
+.main h1{
+    padding-top: 100px;
+    text-align: center;
+    color: black;
+    font-size: 35px
+}
+.main .board{
+    width: 80%;
+    height: 800px;
+    background-color: #FFFFFF;
+    text-align: center;
+    border-radius: 10px;
+    margin: 40px auto;
+    box-shadow: 0 5px 10px rgba(0, 0, 0,0.2);
+}
+.main .line{
+    margin-top: 20px;
+    width: 95%;
+    height: 100px;
+    background-color: #FFFFFF;
+    transition: all 0.3s ease;
+    text-align: left;
+    display: inline-block;
+    margin-bottom: 30px;
+
+
+}
+.main .table:hover{
+    background-color: #FFF5F0;
+    transform: translateX(-8px);
+
+}
+.main .table{
+    background-color: rgba(255, 255, 255, 0);
+    width: 90%;
+    height: 40px;
+    margin: 40px auto;
+    margin-bottom: 200px;
+    transition: all 0.3s ease;
+    
+    
+    
+}
+.main table{
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0);
+    overflow: hidden; 
+    font-family: Arial, sans-serif;
+}
+
+
+.main thead{
+    background-color: #1A1A1A;
+    color: white;
+    height: 40px;
+}
+
+.price-table th{
+    padding: 18px;
+    text-align: left;
+    font-size: 16px;
+    text-emphasis: none;
+    font-weight: bold;
+}
+
+
+.main td{
+    padding: 20px;
+    font-size: 15px;
+    color: #333;
+}
+
+
+
+
+.main .price{
+    color: #FF6B35;
+    font-weight: bold;
+    text-align: right;
+    font-size: 20px;
+    margin-right: 20px;
+    padding-right: 100px;
+}
+.main input,textarea {
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 5px;
+    width: 40%;
+    height: 50px;
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+.main  .box{
+    margin-top: 30px;
+    padding-top: 18px;
+    width: 180px;
+    height: 60px;
+    text-align: center;
+    display: inline-block;
+    background-color: #FF6B35;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    margin-right: 20px;
+    margin-right: 400px;
+}
+.main  a{
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    
+    text-decoration: none;
+}
+.main   .box:hover{
+    box-shadow: 0 5px 10px rgb(203, 111, 32);
+    transform: translateY(-3px);
+
+}
+.footer{
+    background-color: #1A1A1A;
+    width: 100%;
+    height: 100px;
+    text-align: center;
+}
+.footer p{
+    padding-top: 40px;
+    color: white;
+}
+.footer a{
+    color: #FF6B35;
+    text-decoration: none;
+}
+
+
